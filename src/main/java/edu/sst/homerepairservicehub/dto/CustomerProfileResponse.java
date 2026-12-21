@@ -1,5 +1,12 @@
 package edu.sst.homerepairservicehub.dto;
 
-public class CustomerProfileResponse {
-    // TODO: Define response fields for CustomerProfile
+import java.util.List;
+
+public record CustomerProfileResponse(
+        Long id,
+        String name,
+        String email,
+        String description,
+        List<String> tags
+) {
 }

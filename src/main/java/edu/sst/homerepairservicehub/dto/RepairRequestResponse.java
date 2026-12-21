@@ -1,5 +1,12 @@
 package edu.sst.homerepairservicehub.dto;
 
-public class RepairRequestResponse {
-    // TODO: Define response fields for RepairRequest
+import java.util.List;
+
+public record RepairRequestResponse(
+        Long id,
+        String title,
+        String description,
+        List<String> tags,
+        Long customerId
+) {
 }
